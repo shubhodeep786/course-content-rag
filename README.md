@@ -41,4 +41,4 @@ calibration set, chosen before the test questions were run.
 - The calibration scores overlapped (0.678 unanswerable, 0.592 answerable), so no threshold is exact:
   some real questions get "not found" and some unanswerable ones get an unrelated passage.
 - The content is tiny; the speed and hit rate say nothing about a large library.
-- No authentication or rate limits. The CI workflow has never run, and Python 3.12 is untested.
+- No authentication or rate limits. CI runs lint and tests on Python 3.12; the measured results above come from Python 3.14.
