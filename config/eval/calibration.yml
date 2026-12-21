@@ -1,0 +1,13 @@
+# Used to choose the threshold. source: null means the content cannot answer it.
+- ["How long should my resume be?", resume-writing#length]
+- ["What is the difference between WHERE and HAVING?", sql-foundations#grouping]
+- ["How should I answer behavioural questions?", interview-preparation#the-star-method]
+- ["When should I use a tuple instead of a list?", python-basics#lists-and-tuples]
+- ["How do I fix a merge conflict?", git-essentials#merge-conflicts]
+- ["How should I end a group discussion?", group-discussion#concluding]
+- ["What is the weather like today?", null]
+- ["Give me a recipe for tomato soup.", null]
+- ["What salary will I get at Google?", null]
+- ["How do I deploy a Kubernetes cluster?", null]
+- ["When is the next exam date?", null]
+- ["How much does this course cost?", null]
